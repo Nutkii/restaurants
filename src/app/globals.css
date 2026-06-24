@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dark-reddish core */
+  --color-burgundy-50: #fbeef0;
+  --color-burgundy-100: #f3d2d7;
+  --color-burgundy-200: #e2a3ab;
+  --color-burgundy-300: #cd6c78;
+  --color-burgundy-400: #a83847;
+  --color-burgundy-500: #7d1f2c;
+  --color-burgundy-600: #5f1721;
+  --color-burgundy-700: #4a0e17; /* primary dark */
+  --color-burgundy-800: #380a11;
+  --color-burgundy-900: #26060b;
+
+  /* Creamy surfaces */
+  --color-cream-50: #fffdf7;
+  --color-cream-100: #fdfbf7; /* default background */
+  --color-cream-200: #fffdd0; /* warm alt surface */
+  --color-cream-300: #f3ecdf;
+  --color-cream-400: #e7dcc8;
+
+  /* Muted rose accent */
+  --color-rose-accent: #b76e79;
+  --color-rose-soft: #c98b8b;
+
+  /* Gold accent */
+  --color-gold: #c9a227;
+  --color-gold-soft: #d8b85a;
+
+  /* Semantic */
+  --color-background: var(--color-cream-100);
+  --color-foreground: #2a1216;
+  --color-surface: #ffffff;
+  --color-border: var(--color-cream-400);
+
+  /* Fonts */
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
