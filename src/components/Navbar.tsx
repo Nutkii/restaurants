@@ -1,16 +1,19 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
-
-const links = [
-  { href: "/discover", label: "Discover" },
-  { href: "/map", label: "Map" },
-  { href: "/owners", label: "For Owners" },
-];
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { LocaleSwitcher } from "./LocaleSwitcher";
 
 export function Navbar() {
+  const t = useTranslations("Nav");
   const [open, setOpen] = useState(false);
+
+  const links = [
+    { href: "/discover", label: t("discover") },
+    { href: "/map", label: t("map") },
+    { href: "/owners", label: t("owners") },
+  ];
 
   return (
     <header className="sticky top-0 z-50 border-b border-burgundy-600 bg-burgundy-700 text-cream-100">
@@ -38,30 +41,33 @@ export function Navbar() {
             href="/login"
             className="text-sm font-medium text-cream-200/90 transition-colors hover:text-gold"
           >
-            Log in
+            {t("login")}
           </Link>
           <Link
             href="/register"
             className="rounded-full bg-gold px-4 py-2 text-sm font-semibold text-burgundy-800 transition-colors hover:bg-gold-soft"
           >
-            Sign up
+            {t("signup")}
           </Link>
+          <LocaleSwitcher />
         </div>
 
         {/* Mobile toggle */}
-        <button
-          type="button"
-          aria-label="Toggle menu"
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-          className="md:hidden"
-        >
-          <div className="space-y-1.5">
-            <span className="block h-0.5 w-6 bg-cream-100" />
-            <span className="block h-0.5 w-6 bg-cream-100" />
-            <span className="block h-0.5 w-6 bg-cream-100" />
-          </div>
-        </button>
+        <div className="flex items-center gap-4 md:hidden">
+          <LocaleSwitcher />
+          <button
+            type="button"
+            aria-label="Toggle menu"
+            aria-expanded={open}
+            onClick={() => setOpen((v) => !v)}
+          >
+            <div className="space-y-1.5">
+              <span className="block h-0.5 w-6 bg-cream-100" />
+              <span className="block h-0.5 w-6 bg-cream-100" />
+              <span className="block h-0.5 w-6 bg-cream-100" />
+            </div>
+          </button>
+        </div>
       </nav>
 
       {/* Mobile menu */}
@@ -83,14 +89,14 @@ export function Navbar() {
               onClick={() => setOpen(false)}
               className="rounded-md px-2 py-2 text-sm font-medium text-cream-200/90 hover:bg-burgundy-600 hover:text-gold"
             >
-              Log in
+              {t("login")}
             </Link>
             <Link
               href="/register"
               onClick={() => setOpen(false)}
               className="mt-1 rounded-full bg-gold px-4 py-2 text-center text-sm font-semibold text-burgundy-800 hover:bg-gold-soft"
             >
-              Sign up
+              {t("signup")}
             </Link>
           </div>
         </div>

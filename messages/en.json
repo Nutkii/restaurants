@@ -1,0 +1,36 @@
+{
+  "Meta": {
+    "title": "Sufra — Find your table by vibe",
+    "description": "Discover Tbilisi restaurants by vibe, parking ease, outdoor seating and more — not just cuisine and price."
+  },
+  "Nav": {
+    "discover": "Discover",
+    "map": "Map",
+    "owners": "For Owners",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "Footer": {
+    "tagline": "Find your table in Tbilisi by vibe, parking, seating and more.",
+    "explore": "Explore",
+    "discover": "Discover",
+    "map": "Map",
+    "restaurants": "Restaurants",
+    "owners": "For Owners",
+    "listPlace": "List your place",
+    "copyright": "© {year} Sufra. Made for Tbilisi."
+  },
+  "Home": {
+    "badge": "Tbilisi · find your table",
+    "title": "A nice, delicious beginning.",
+    "subtitle": "Discover restaurants by the things that actually decide your night — the vibe, the parking, the patio. Not just cuisine and price.",
+    "ctaExplore": "Start exploring",
+    "ctaOwner": "I own a restaurant",
+    "vibeTitle": "Vibe Check",
+    "vibeDesc": "Romantic, lively, cozy or aesthetic — search the mood.",
+    "parkingTitle": "Parking Ease",
+    "parkingDesc": "Private lot, free street, valet — know before you go.",
+    "outdoorTitle": "Outdoor Seating",
+    "outdoorDesc": "Heated patio, rooftop or garden, filtered in a tap."
+  }
+}

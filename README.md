@@ -7,6 +7,7 @@ Restaurant discovery web app for Tbilisi. Find places by **vibe**, **parking eas
 - Tailwind CSS v4
 - Leaflet + OpenStreetMap (interactive map, no API key)
 - Mock data + fake auth for v1 (types are Prisma-ready for a real backend later)
+- Bilingual: English + Georgian (ქართული) via next-intl, locale routing `/en` · `/ka`
 
 ## Theme
 Dark-reddish + creamy palette — Burgundy `#4A0E17`, Cream `#FDFBF7`, muted rose/gold accents.
